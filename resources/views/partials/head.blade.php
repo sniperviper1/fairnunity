@@ -4,7 +4,7 @@
 <title>{{ $title ?? config('app.name') }}</title>
 
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ asset('build/assets/logo/asso_logo.png') }}" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />

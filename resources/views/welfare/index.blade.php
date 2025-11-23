@@ -73,37 +73,37 @@
         </div>
 
         {{-- Credit Welfare Form --}}
-<div class="p-4 bg-white dark:bg-gray-900 rounded-xl border">
-    <h3 class="text-lg font-semibold mb-3">Credit Welfare</h3>
-    <form id="creditForm" action="{{ route('welfare.credit') }}" method="POST" class="flex flex-col gap-3">
-        @csrf
-
-        {{-- Searchable Member Dropdown --}}
-        <div>
-            <label class="block text-sm font-medium text-gray-700 dark:text-neutral-300 mb-1">
-                Select Member
-            </label>
-            <select id="memberSelect" style="width: 100%;" required></select>
+        <div class="p-4 bg-white dark:bg-gray-900 rounded-xl border">
+            <h3 class="text-lg font-semibold mb-3">Credit Welfare</h3>
+            <form id="creditForm" action="{{ route('welfare.credit') }}" method="POST" class="flex flex-col gap-3">
+                @csrf
+            
+                {{-- Searchable Member Dropdown --}}
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 dark:text-neutral-300 mb-1">
+                        Select Member
+                    </label>
+                    <select id="memberSelect" style="width: 100%;" required></select>
+                </div>
+            
+                {{-- Hidden fields --}}
+                <input type="hidden" name="member_id" id="selectedMemberId">
+                <input type="hidden" name="account_number_id" id="selectedAccountId">
+            
+                {{-- Amount --}}
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 dark:text-neutral-300 mb-1">Amount (GHS)</label>
+                    <input type="number" name="amount" min="0.01" step="0.01"
+                        class="form-input rounded-lg border-neutral-300 dark:border-neutral-600 dark:bg-neutral-800 dark:text-neutral-100 w-full"
+                        required>
+                </div>
+            
+                <button type="submit"
+                    class="bg-blue-600 dark:bg-blue-500 text-white dark:text-neutral-100 py-2 rounded-lg font-semibold hover:bg-blue-700 dark:hover:bg-blue-400 transition-colors">
+                    Credit Welfare
+                </button>
+            </form>
         </div>
-
-        {{-- Hidden fields --}}
-        <input type="hidden" name="member_id" id="selectedMemberId">
-        <input type="hidden" name="account_number_id" id="selectedAccountId">
-
-        {{-- Amount --}}
-        <div>
-            <label class="block text-sm font-medium text-gray-700 dark:text-neutral-300 mb-1">Amount (GHS)</label>
-            <input type="number" name="amount" min="0.01" step="0.01"
-                class="form-input rounded-lg border-neutral-300 dark:border-neutral-600 dark:bg-neutral-800 dark:text-neutral-100 w-full"
-                required>
-        </div>
-
-        <button type="submit"
-            class="bg-blue-600 dark:bg-blue-500 text-white dark:text-neutral-100 py-2 rounded-lg font-semibold hover:bg-blue-700 dark:hover:bg-blue-400 transition-colors">
-            Credit Welfare
-        </button>
-    </form>
-</div>
 
         {{-- Welfare Accounts Table --}}
         <div

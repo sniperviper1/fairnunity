@@ -1871,7 +1871,7 @@
             </div>
 
 
-            <img src="{{ asset('build/assets/asso/WhatsApp Image 2025-11-12 at 13.51.33_6fb122cb.jpg') }}"
+            <img src="{{ asset('build/assets/asso/WhatsApp Image 2025-11-12 at 13.51.37_5b0b4689.jpg') }}"
                 alt="">
 
         </div @if (Route::has('login'))
